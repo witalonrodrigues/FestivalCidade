@@ -41,5 +41,13 @@ public class FestivalCidade
 
         boolean acessoLoungeVip =
         quantidadeDias > 2 && pontuacaoFidelidade >= 500;
+
+        System.out.println("\nCheckout: ");
+        System.out.println("Fã: " + nomeFa.toUpperCase());
+        System.out.printf("Valor bruto: R$ %.2f%n", custoBruto);
+        System.out.printf("Valor final: R$ %.2f%n", valorFinal);
+        System.out.println(
+                "Acesso ao Lounge VIP: " + acessoLoungeVip
+        );
     }
 }
