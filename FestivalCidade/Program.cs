@@ -11,5 +11,12 @@ public class FestivalCidade
         String nomeFa = scanner.nextLine();
 
         scanner.close();
+
+        System.out.print("Quantidade de dias de show: ");
+        int quantidadeDias = scanner.nextInt();
+        scanner.nextLine();
+
+        System.out.print("Cupom de desconto: ");
+        String cupom = scanner.nextLine();
     }
 }
