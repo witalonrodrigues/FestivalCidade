@@ -1,4 +1,6 @@
-﻿import java.util.Scanner;
+﻿using static System.Runtime.InteropServices.JavaScript.JSType;
+
+import java.util.Scanner;
 
 public class FestivalCidade
 {
@@ -33,5 +35,11 @@ public class FestivalCidade
         }
 
         double valorFinal = custoBruto - desconto;
+
+        System.out.print("Pontuação do clube de fidelidade: ");
+        int pontuacaoFidelidade = scanner.nextInt();
+
+        boolean acessoLoungeVip =
+        quantidadeDias > 2 && pontuacaoFidelidade >= 500;
     }
 }
