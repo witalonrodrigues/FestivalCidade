@@ -24,5 +24,14 @@ public class FestivalCidade
 
         double custoBruto =
                 taxaServico + (quantidadeDias * precoPorDia);
+
+        double desconto = 0.00;
+
+        if (cupom.equalsIgnoreCase("ROCK10"))
+        {
+            desconto = custoBruto * 0.10;
+        }
+
+        double valorFinal = custoBruto - desconto;
     }
 }
