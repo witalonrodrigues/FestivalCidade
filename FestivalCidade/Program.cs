@@ -18,5 +18,11 @@ public class FestivalCidade
 
         System.out.print("Cupom de desconto: ");
         String cupom = scanner.nextLine();
+
+        double taxaServico = 15.00;
+        double precoPorDia = 120.00;
+
+        double custoBruto =
+                taxaServico + (quantidadeDias * precoPorDia);
     }
 }
